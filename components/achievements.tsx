@@ -6,6 +6,11 @@ export function Achievements() {
       credential: "https://labs.hackthebox.com/achievement/season/3080599/15",
     },
     {
+      name: "Seize Da Flaq 2026 — Pre-Screening Round",
+      description: "Ranked 18th as a team.",
+      credential: "https://drive.proton.me/urls/70TDFDVPA8#EYUS5inhi6cA",
+    },
+    {
       name: "Null Origin CTF",
       description: "Ranked 56th as a team.",
       credential: "https://creds.cyberhx.com/verify?id=NO-2026-A2E5AB",
