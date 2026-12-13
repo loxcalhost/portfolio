@@ -2,18 +2,18 @@ export const frontmatter = {
   title: "Hack The Box Connected Machine Writeup",
   slug: "hack-the-box-connected-machine-writeup",
   category: "HTB Machine",
+  tags: "FreePBX, CVE-2025-57819, SQL Injection, Authentication Bypass, Remote Code Execution, incron, Command Injection, SUID, Privilege Escalation",
   description:
-    "A detailed walkthrough of exploiting CVE-2025-57819 in FreePBX to gain unauthenticated remote code execution, establish SSH access, and escalate privileges to root through an insecure incron configuration.",
+    "Complete walkthrough of the Hack The Box Connected machine, covering unauthenticated SQL injection and remote code execution in FreePBX v16.0.40.7 (CVE-2025-57819), SSH persistence as asterisk, and root privilege escalation through an incron command injection vulnerability in sysadmin_manager.",
   date: "2026-12-13",
 };
 
 export const metadata = {
   title:
-    "HackTheBox Connected Writeup – FreePBX RCE & Root Privilege Escalation | loxcalhost",
+    "HackTheBox Connected Writeup | FreePBX RCE via CVE-2025-57819 to Root via incron | loxcalhost",
   description:
-    "HackTheBox Connected machine walkthrough covering FreePBX CVE-2025-57819 exploitation, unauthenticated RCE, SSH persistence, and root privilege escalation through incron command injection.",
+    "Step-by-step Hack The Box Connected walkthrough demonstrating exploitation of CVE-2025-57819 in FreePBX v16.0.40.7, unauthenticated SQL injection, web shell deployment, SSH key persistence, and privilege escalation to root through command injection in incron and sysadmin_manager.",
 };
-
 ## Introduction
 
 This report documents the security assessment and successful exploitation chain executed against a target Linux deployment running **FreePBX v16.0.40.7**. FreePBX is a widely adopted web-based graphical user interface (GUI) designed to administer Asterisk, an open-source Voice over IP (VoIP) and telephony engine.
